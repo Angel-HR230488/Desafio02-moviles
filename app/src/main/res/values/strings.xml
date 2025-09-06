@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Desafio02HR230488</string>
+    <string name="login_title">Iniciar sesión</string>
+    <string name="register_title">Crear cuenta</string>
+    <string name="welcome_title">Bienvenido</string>
+    <string name="tasks_title">Mis tareas</string>
+
+    <string name="btn_login">Ingresar</string>
+    <string name="btn_register">Registrar</string>
+    <string name="btn_tasks">Ver mis tareas</string>
+    <string name="btn_logout">Cerrar sesión</string>
+
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_name">Nombre (opcional)</string>
+    <string name="hint_title">Título (obligatorio)</string>
+    <string name="hint_desc">Descripción (opcional)</string>
+</resources>
